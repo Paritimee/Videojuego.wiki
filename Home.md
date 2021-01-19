@@ -5,4 +5,4 @@ Aquí hablaremos sobre dos juegos, los cuales, uno ha resucitado su franquicia y
 
 Si os interesa un hack and slash en el cual matas demonios de distintas formas [Devil May Cry (DMC)](https://github.com/Paritimee/Videojuego/wiki/Devil-May-Cry-5) es tu juego.
 
-[Genshin Impact](https://github.com/Paritimee/Videojuego/wiki/Genshin-Impact)
+Si os interesa un juego RPG de mundo abierto con retos y puzles, además de una historia llamativa el [Genshin Impact](https://github.com/Paritimee/Videojuego/wiki/Genshin-Impact) es tu juego deseado.
