@@ -1,4 +1,4 @@
-# Introducción a Genshin Impact.
+# Genshin Impact, un juego RPG que ha llamado a muchos jugadores con sus grandes diseños.
 
 ![Imágen introductiva](https://cdn.hobbyconsolas.com/sites/navi.axelspringer.es/public/media/image/2020/10/genshin-impact-2120177.jpg)
 
