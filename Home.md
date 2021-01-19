@@ -1,1 +1,1 @@
-Welcome to the Videojuego wiki!
+# Bienvenido a Videojuego wiki
