@@ -1,4 +1,4 @@
-### **Bienvenidos al apartado de Devil May Cry 5 en el cual hablaremos de como este hack and slash dejo a sus fans anonadados.**
+## **Bienvenidos al apartado de Devil May Cry 5 en el cual hablaremos de como este hack and slash dejo a sus fans anonadados.**
 ![](https://i1.wp.com/www.pcmgames.com/wp-content/uploads/2019/02/Devil-May-Cry-5-WP-2.jpg?fit=1920%2C1080&ssl=1)
 
 * La ultima entrega de Devil May Cry fue el 4 que salió en 2008, pero en mitad de la conferencia E3 de 2018 se anuncio la Devil May Cry 5 el cual continuaría con la historia de la saga justo donde lo habían dejado.
